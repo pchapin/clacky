@@ -13,8 +13,8 @@ import java.math.BigInteger;
  */
 public class Rational implements Comparable<Rational> {
 
-    public static Rational ZERO = new Rational(0, 1);
-    public static Rational ONE = new Rational(1, 1);
+    public static final Rational ZERO = new Rational(0, 1);
+    public static final Rational ONE = new Rational(1, 1);
 
     // TODO: Use list of prime factors for n and d. (Faster?)
     private BigInteger n;
